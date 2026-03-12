@@ -1,7 +1,7 @@
 <h1 align="center">👋 Olá, eu sou Vinicius Eduardo Malheiro</h1>
 
 <p align="center">
-Full Stack Developer | React | Node | TypeScript
+Full Stack Developer | React | Node | TypeScript | SQL Server
 </p>
 
 <p align="center">
